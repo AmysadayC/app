@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Making Albums - Customize Your Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <script src="script.js"></script>
+    <header>
+        <h1>Making Albums</h1>
+        <p>Customize and express yourself freely</p>
+    </header>
+
+    <main class="customization-container">
+
+        <!-- Vinyl Section -->
+        <section class="format-section">
+            <div class="format-preview">
+                <div class="vinyl-record" id="vinyl-preview">
+                    <div class="vinyl-center"></div>
+                    <div class="vinyl-label">
+                        <h3>My Album</h3>
+                        <p>Artist Name</p>
+                    </div>
+                </div>
+            </div>
+            <div class="controls">
+                <h2>Vinyl Record</h2>
+                <div class="color-picker-group">
+                    <label for="vinyl-color">Background Color:</label>
+                    <input type="color" id="vinyl-color" value="#8B0000">
+                </div>
+            </div>
+        </section>
+
+        <!-- CD Section -->
+        <section class="format-section">
+            <div class="format-preview">
+                <div class="cd-case" id="cd-preview">
+                    <div class="cd-disc">
+                        <div class="cd-center"></div>
+                    </div>
+                    <div class="cd-label">
+                        <h3>My Album</h3>
+                        <p>Artist Name</p>
+                    </div>
+                </div>
+            </div>
+            <div class="controls">
+                <h2>CD Case</h2>
+                <div class="color-picker-group">
+                    <label for="cd-color">Background Color:</label>
+                    <input type="color" id="cd-color" value="#1E90FF">
+                </div>
+            </div>
+        </section>
+
+        <!-- Tape Section -->
+        <section class="format-section">
+            <div class="format-preview">
+                <div class="tape-case" id="tape-preview">
+                    <div class="tape-window">
+                        <div class="tape-reel left-reel"></div>
+                        <div class="tape-reel right-reel"></div>
+                    </div>
+                    <div class="tape-label">
+                        <h3>My Album</h3>
+                        <p>Artist Name</p>
+                    </div>
+                </div>
+            </div>
+            <div class="controls">
+                <h2>Cassette Tape</h2>
+                <div class="color-picker-group">
+                    <label for="tape-color">Background Color:</label>
+                    <input type="color" id="tape-color" value="#FF6347">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

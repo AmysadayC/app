@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 2px solid #333;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cccccc;
+}
+
+.customization-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.format-section {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background-color: #111111;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+
+.format-preview {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls {
+    flex: 1;
+}
+
+.controls h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.color-picker-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.color-picker-group label {
+    font-size: 1.1rem;
+    color: #cccccc;
+}
+
+.color-picker-group input[type="color"] {
+    width: 60px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Vinyl Record Styles */
+.vinyl-record {
+    width: 200px;
+    height: 200px;
+    background-color: #5b0202;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+    transition: background-color 0.3s ease;
+}
+
+.vinyl-center {
+    width: 50px;
+    height: 50px;
+    background-color: #000;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.vinyl-label {
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.vinyl-label h3 {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.vinyl-label p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+/* CD Case Styles */
+.cd-case {
+    width: 180px;
+    height: 180px;
+    background-color: #1E90FF;
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(30, 144, 255, 0.5);
+    transition: background-color 0.3s ease;
+}
+
+.cd-disc {
+    width: 120px;
+    height: 120px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cd-center {
+    width: 20px;
+    height: 20px;
+    background-color: #000;
+    border-radius: 50%;
+}
+
+.cd-label {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    text-align: center;
+    color: white;
+}
+
+.cd-label h3 {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+}
+
+.cd-label p {
+    font-size: 0.7rem;
+    opacity: 0.8;
+}
+
+/* Tape Case Styles */
+.tape-case {
+    width: 220px;
+    height: 140px;
+    background-color: #FF6347;
+    border-radius: 8px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(255, 99, 71, 0.5);
+    transition: background-color 0.3s ease;
+}
+
+.tape-window {
+    width: 180px;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-bottom: 10px;
+}
+
+.tape-reel {
+    width: 30px;
+    height: 30px;
+    background-color: #333;
+    border-radius: 50%;
+    position: relative;
+}
+
+.tape-reel::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: #666;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.tape-label {
+    text-align: center;
+    color: white;
+}
+
+.tape-label h3 {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+}
+
+.tape-label p {
+    font-size: 0.7rem;
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .format-section {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .customization-container {
+        padding: 1rem;
+    }
+}
